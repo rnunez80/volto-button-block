@@ -68,6 +68,8 @@
 .__button .ui.button .button-title,
 .__button .ui.button .button-desc {
   display: block;
+  width: 100%;
+  text-align: inherit;
 }
 
 .ui.button.white {
@@ -100,19 +102,35 @@
   color: #5a5a5a;
 }
 
-button.ui.button.left,
-a.ui.button.left,
-.ui.button.left {
-  text-align: left;
+.block.__button .align button.ui.button.left,
+.block.__button .align a.ui.button.left,
+.block.__button .align .ui.button.left,
+.block.__button button.ui.button.text-align-left,
+.block.__button a.ui.button.text-align-left,
+.block.__button .ui.button.text-align-left {
+  text-align: left !important;
   align-items: flex-start !important;
   padding-left: 1em !important;
   padding-right: 1em !important;
 }
 
-button.ui.button.right,
-a.ui.button.right,
-.ui.button.right {
-  text-align: right;
+.block.__button .align button.ui.button.center,
+.block.__button .align a.ui.button.center,
+.block.__button .align .ui.button.center,
+.block.__button button.ui.button.text-align-center,
+.block.__button a.ui.button.text-align-center,
+.block.__button .ui.button.text-align-center {
+  text-align: center !important;
+  align-items: center !important;
+}
+
+.block.__button .align button.ui.button.right,
+.block.__button .align a.ui.button.right,
+.block.__button .align .ui.button.right,
+.block.__button button.ui.button.text-align-right,
+.block.__button a.ui.button.text-align-right,
+.block.__button .ui.button.text-align-right {
+  text-align: right !important;
   align-items: flex-end !important;
   padding-left: 1em !important;
   padding-right: 1em !important;

@@ -48,13 +48,15 @@ const View = ({ data, isEditMode, className }) => {
     <span className="button-desc">{data.description}</span>
   ) : null;
 
+  const textPosition = data.textPosition || 'center';
+
   const buttonClasses = cx(
     'ui button',
     `btn-${data.emphasis || 'primary'}`,
-    data.align,
     data.emphasis,
     data.size,
-    data.textPosition,
+    textPosition,
+    `text-align-${textPosition}`,
   );
 
   // Determine the link element
@@ -98,7 +100,7 @@ const View = ({ data, isEditMode, className }) => {
   return (
     <div className={cx('block __button', className)}>
       <div className="button container block-inner-container">
-        <div className={cx(`align ${data?.inneralign}`)}>{linkElement}</div>
+        <div className={cx('align', data?.inneralign)}>{linkElement}</div>
       </div>
     </div>
   );

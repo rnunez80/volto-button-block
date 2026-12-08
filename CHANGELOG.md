@@ -1,5 +1,10 @@
 # Change Log
 
+## 2.2.1 (2026-12-08)
+
+### Bugfix
+- **Button Text Alignment (`View.jsx`, `main.less`, `View.test.jsx`):** Fixed button text alignment (`left`, `center`, `right`) by defaulting `textPosition` to `'center'`, adding `text-align-${textPosition}` to the button link (removing stale `data.align` usage and fixing `cx('align', data?.inneralign)`), adding higher-specificity alignment rules in `main.less` to override `volto-deco` flex centering, and setting `width: 100%; text-align: inherit;` on `.button-title` and `.button-desc` with Vitest unit tests.
+
 ## 2.2.0 (2026-11-23)
 
 ### Feature
