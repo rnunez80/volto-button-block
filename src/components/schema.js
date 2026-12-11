@@ -33,6 +33,10 @@ const messages = defineMessages({
     id: 'Size',
     defaultMessage: 'Size',
   },
+  Style: {
+    id: 'Style',
+    defaultMessage: 'Style',
+  },
   textposition: {
     id: 'textposition',
     defaultMessage: 'Text Alignment',
@@ -56,6 +60,7 @@ export const ButtonSchema = (props) => {
           'textPosition',
           'emphasis',
           'size',
+          'style',
         ],
       },
     ],
@@ -104,6 +109,15 @@ export const ButtonSchema = (props) => {
           ['medium', 'Medium'],
           ['large', 'Large'],
           ['huge', 'Huge'],
+        ],
+      },
+      style: {
+        title: props.intl.formatMessage(messages.Style),
+        default: 'rounded',
+        choices: [
+          ['rounded', 'Rounded'],
+          ['square', 'Square'],
+          ['step', 'Step'],
         ],
       },
     },

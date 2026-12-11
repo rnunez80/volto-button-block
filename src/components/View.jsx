@@ -49,12 +49,16 @@ const View = ({ data, isEditMode, className }) => {
   ) : null;
 
   const textPosition = data.textPosition || 'center';
+  const buttonStyle = data.style || 'rounded';
+  const buttonSize = data.size || 'medium';
+  const emphasis = data.emphasis || 'primary';
 
   const buttonClasses = cx(
     'ui button',
-    `btn-${data.emphasis || 'primary'}`,
-    data.emphasis,
-    data.size,
+    `btn-${emphasis}`,
+    emphasis,
+    buttonSize,
+    `btn-style-${buttonStyle}`,
     textPosition,
     `text-align-${textPosition}`,
   );
@@ -98,7 +102,9 @@ const View = ({ data, isEditMode, className }) => {
   ) : null;
 
   return (
-    <div className={cx('block __button', className)}>
+    <div
+      className={cx('block __button', `button-style-${buttonStyle}`, className)}
+    >
       <div className="button container block-inner-container">
         <div className={cx('align', data?.inneralign)}>{linkElement}</div>
       </div>

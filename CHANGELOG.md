@@ -1,5 +1,14 @@
 # Change Log
 
+## 2.3.0 (2026-12-11)
+
+### Feature
+- **Button Shape Style Option (`schema.js`, `View.jsx`, `main.less`, `View.test.jsx`):** Added the `style` schema field (`rounded` default, `square`, `step`) emitting `button-style-*` and `btn-style-*` classes, and styled `btn-style-step` with `clip-path` interlocking chevrons that extend across desktop multi-column row gaps (`--deco-row-gap`, `--btn-step-arrow`, `--btn-step-gap`) and stack cleanly on mobile.
+- **Dark Mode Secondary & Tertiary Buttons (`main.less`):** Added dark mode styles for secondary emphasis buttons (light surface with dark text) and tertiary emphasis buttons (warm gold surface with dark text).
+
+### Bugfix
+- **Uniform Button Sizing (`View.jsx`, `main.less`):** Standardized padding (`0.8em 1.75em`), `min-height: 2.75em`, `line-height: 1.25`, explicit per-size `font-size` rules (`.tiny`, `.medium`, `.large`, `.huge`), default `medium` size / `primary` emphasis classes, and `.button-title` / `.button-desc` typography so buttons of the same size render with identical height and width across all emphases.
+
 ## 2.2.1 (2026-12-08)
 
 ### Bugfix
